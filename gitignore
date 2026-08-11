@@ -1,0 +1,70 @@
+########################################
+# NetBeans
+########################################
+/nbproject/private/
+/nbproject/Makefile-*
+/nbproject/*.xml
+
+########################################
+# OS / Editor junk
+########################################
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+########################################
+# Environment & secrets
+########################################
+.env
+.env.*
+config.php
+config/*.php
+secrets.php
+
+########################################
+# Database & uploads
+########################################
+*.sql
+*.sqlite
+/uploads/
+/storage/
+/tmp/
+/cache/
+
+########################################
+# Dependencies
+########################################
+/vendor/          # Composer
+/node_modules/    # NPM / frontend builds
+
+########################################
+# Build / dist
+########################################
+/dist/
+/build/
+/public/build/
+
+########################################
+# XAMPP / local server files
+########################################
+/xampp/
+/htdocs/.htaccess.backup
+
+########################################
+# Tests & coverage
+########################################
+/coverage/
+/phpunit.xml
+/.phpunit.result.cache
+
+########################################
+# IDE / misc
+########################################
+.idea/
+.vscode/
+*.iml
